@@ -1962,10 +1962,10 @@
     tsconfig-paths "4.2.0"
     typescript "~6.0.2"
 
-"@nestjs/common@^12.7.3":
-  version "12.7.3"
-  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.3.tgz#41d532fe995bb46c708abd6e5fc29559ee0ad4f6"
-  integrity sha512-tCrm80KNTHXK06E9pbxdv3kK92+7JINoNvhWZKuxlo4aNeEARnWJGe2YjOdqvq8Ucq0h3PtaxZJX8wc9544Oqw==
+"@nestjs/common@^12.7.6":
+  version "12.7.6"
+  resolved "https://registry.yarnpkg.com/@nestjs/common/-/common-12.7.6.tgz#dc2edc29670eac60a3339efcb4871b1743cd2276"
+  integrity sha512-axI2hJGeunoKLQl4NA2edD95sVsWueJF24IrWbXSzJ0qT96sAW/x3qutxds6DXDiQad/AKdRUg+QM+QAmgqIVw==
   dependencies:
     uid "2.0.2"
     "@standard-schema/spec" "1.1.0"
